@@ -1,12 +1,12 @@
 const BASE=self.registration.scope;
-const CACHE='nihongo-book-1f8392e404', CORE=["scenes.webp","index.html","icon-180.png","icon-192.png","icon-512.png","manifest.webmanifest"];
+const CACHE='nihongo-book-83e9a028dc', CORE=["index.html","kana.html","icon-180.png","icon-192.png","icon-512.png","manifest.webmanifest","scenes.webp"];
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const bin=await caches.open(CACHE);await bin.addAll(CORE.map(p=>new Request(new URL(p,BASE),{cache:'reload'})));await self.skipWaiting()
 })()));
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
 async function fromCache(req){
  const cache=await caches.open(CACHE);
- const path=req.mode==='navigate'?new URL('index.html',BASE).href:req.url;
+ const path=req.mode==='navigate'?new URL(new URL(req.url).pathname.endsWith('/kana.html')?'kana.html':'index.html',BASE).href:req.url;
  let have=await cache.match(path);
  if(!have&&req.url.endsWith('.mp3')){
    const old=await caches.match(path);
