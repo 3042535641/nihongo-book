@@ -185,45 +185,60 @@ nav button{padding:7px 1px;font-size:15px}
 @media(max-width:370px){nav button{font-size:14px}.practice{gap:6px}.practice .sub{font-size:12px}.practice .inkbar button{font-size:12px}.rack button{font-size:21px}.tabs button{font-size:14px}#group{font-size:14px}.paper{padding:10px}#app h1{font-size:18px}.mast button,.mast a{font-size:12px}#pace{font-size:12px;padding:6px}.inkbar button{font-size:13px}#democmd button{font-size:12px;padding:5px}}
 @media(min-width:720px) and (orientation:landscape) and (max-height:875px){.practice .gridbox{max-width:32vh}#app .practice{margin:9px 0}#app .rack button{min-height:54px;font-size:24px;padding:6px 0}.paper{padding:14px 20px}body #app{margin:11px auto}}
 body.landing #wrap,body:not(.landing) #hq{display:none!important}
-body.landing{background:#f1f5ef}
-#hq{width:min(810px,94%);margin:0 auto;padding:calc(12px + env(safe-area-inset-top)) 0 26px;font:16px/1.6 "PingFang SC","Microsoft YaHei",sans-serif;color:#153f42}
+body.landing{background:#f3f6f1;color:#173e3d}
+#hq{width:min(888px,92%);margin:auto;padding:calc(20px + env(safe-area-inset-top)) 0 calc(20px + env(safe-area-inset-bottom));font:16px/1.5 "PingFang SC","Microsoft YaHei",sans-serif;color:#163d3a;text-align:left}
 #hq *{box-sizing:border-box}
-#hq button,#hq a,.hTabs a{font:inherit;text-decoration:none;color:inherit;background:none;cursor:pointer;border:0;padding:0;min-height:42px;letter-spacing:0}
-#hq .hqHead,#hq .hqHead>div,.hqMeter>div,.hqPlan>div,.hqShort,.hTabs{display:flex;align-items:center;justify-content:space-between;gap:8px}
-#hq .hqHead{margin-bottom:14px}
-#hq .hqHead img{border-radius:13px}
+#hq button,#hq a,.hTabs a{font:inherit;text-decoration:none;color:inherit;background:none;cursor:pointer;border:0;padding:0;min-height:44px;letter-spacing:0;touch-action:manipulation}
+#hq svg{width:21px;height:21px;flex:none;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round;color:#217667}
+#hq .hqHead,#hq .hqHead>div,#hq .hqHead button,.hTabs{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#hq .hqHead{margin-bottom:18px;position:static;padding:0;background:transparent;box-shadow:none;border:0}
+#hq .hqHead img{border-radius:11px}
 #hq .hqHead strong{font-size:21px}
-#hq .hqHead span{font-size:14px;color:#536d65}
-#hq .hqHead button,#hq .hqPlan button{background:#fffefa;font-size:14px;color:#0b6458;border:1px solid #c8dad0;border-radius:11px;padding:7px 14px;font-weight:600}
-#hq .hqCover{background:#fffefa;display:grid;grid-template-columns:1.45fr 1fr;gap:18px;align-items:center;padding:24px 28px;border:1px solid #dbe5dc;border-radius:22px;box-shadow:0 6px 20px #1c392408}
-.hqPic{background:url(scenes.webp) top left/200% auto no-repeat;aspect-ratio:1/1;mix-blend-mode:multiply}
-#hq .hqCopy b{font-size:15px;color:#994723}
-#hq .hqCopy h1{font-size:35px;line-height:1.35;margin:8px 0;color:#123e3c}
-#hq .hqCopy p{font-size:16px;margin:0 0 16px;color:#41605a}
-#hq #hqBegin{padding:10px 18px;border-radius:12px;background:#06675d;color:white;font-size:17px;font-weight:600;min-height:48px}
-#hq .hqMeter{margin:6px 1px 18px}
-#hq progress{display:block;width:100%;height:10px;appearance:none;border:none;background:#d9e6dd;border-radius:8px;overflow:hidden}
-#hq progress::-webkit-progress-bar{background:#d9e6dd}
-#hq progress::-webkit-progress-value{background:#167868;border-radius:8px}
-#hq #hqErrors{font-size:14px;color:#18685d;font-weight:600}
-#hq .hqMenu{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-#hq .hqMenu>*{background:#fffefa;text-align:left;position:relative;padding:18px 22px;border-radius:15px;border:1px solid #d5e2d8}
-#hq .hqMenu>:first-child{background:#dbeee5;border-color:#a6cfc3}
-#hq .hqMenu b{font-size:20px;display:block}
-#hq .hqMenu span{display:block;font-size:15px;color:#4b6a64;margin-top:4px}
-#hq .hqMenu i{position:absolute;top:14px;right:16px;font:28px Arial;color:#327c6d}
-#hq .hqShort,.hTabs{margin:10px 0 14px;gap:5px}
-#hq .hqShort>*,.hTabs a{flex:auto;display:grid;place-content:center;color:#0d5f56;border-radius:10px;border:1px solid #c6dbd3;background:#fbfcf8;font:600 15px/1.4 "PingFang SC","Microsoft YaHei",sans-serif;padding:7px}
-#hq .hqPlan,#hq .hqReview{margin:14px 0;padding:16px 22px;background:#fffefa;border:1px solid #d9e4db;border-radius:15px}
-#hq h2{font-size:19px;margin:0 0 7px}
-#hq .hqPlan>div{border-top:1px solid #e0eae0;padding:10px 0;gap:16px}
-#hq .hqPlan small{display:block;color:#6f7771;font:13px/1.5 Arial}
-#hq .hqPlan p{flex:1;margin:0;font-size:14px;color:#4a635e}
-#hq .hqPlan b{font-size:16px;display:block;color:#173b3c}
-#hq .hqReview audio{width:100%;display:block;margin-top:9px}
-#hq .hqEnd{font-size:13px;color:#45625a}
+#hq .hqHead span{font-size:14px;color:#57706a;margin-left:6px}
+#hq .hqHead button{gap:6px;font-size:14px;color:#42615a}
+#hq .hqHead svg{width:18px;height:18px}
+#hq .hqCover{background:#fffcf4;display:grid;grid-template-columns:1fr 36%;gap:8px;align-items:center;padding:6px 4% 6px 6%;border:1px solid #e5e4d6;border-radius:22px;box-shadow:0 5px 22px #1c392405;overflow:hidden}
+#hq .hqPic{background:url(scenes.webp) top left/200% auto no-repeat;aspect-ratio:1;mix-blend-mode:multiply;max-width:255px;width:100%;justify-self:center}
+#hq .hqCopy{position:relative;z-index:1;padding:18px 0}
+#hq .hqDate{font-size:15px;color:#9d4e22;font-weight:600}
+#hq .hqCopy h1{font-size:clamp(29px,4.6vw,41px);letter-spacing:.02em;line-height:1.32;margin:8px 0;color:#123d38}
+#hq .hqCopy p{font-size:16px;margin:0 0 22px;color:#50615a}
+#hq #hqBegin{padding:10px 20px;border-radius:12px;background:#06675b;color:white;font-size:17px;font-weight:600;min-height:48px}
+#hq #hqBegin span{font:21px/1 Arial;margin-left:15px}
+#hq .hqGroups{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:22px 0}
+#hq h2{font-size:16px;margin:0 0 9px 3px;color:#465f57;letter-spacing:.05em}
+#hq .hqMenu{background:#fffefa;border:1px solid #dae4da;border-radius:16px;overflow:hidden}
+#hq .hqMenu>*{display:flex;width:100%;align-items:center;padding:0 18px;gap:12px;text-align:left;border-radius:0;min-height:67px}
+#hq .hqMenu>*+*{border-top:1px solid #e6ebe4}
+#hq .hqMenu b{font-size:17px;flex:auto}
+#hq .hqMenu span{font-size:14px;color:#526b64}
+#hq .hqMenu>*:after{content:'›';font:25px Arial;color:#69887c}
+#hq .hqTools{margin:0;background:none;border:0;border-top:1px solid #d8e2d9;color:#435f57;font-size:15px;padding:0 3px}
+#hq .hqTools summary{display:flex;justify-content:space-between;align-items:center;cursor:pointer;min-height:50px;font-weight:600;list-style:none}
+#hq .hqTools summary::-webkit-details-marker{display:none}
+#hq .hqTools summary:after{content:'＋';font-size:20px;font-weight:400}
+#hq .hqTools[open] summary:after{content:'−'}
+#hq .hqTools audio{display:block;margin:8px 0;width:100%}
+#hq .hqLinks,.hTabs{display:flex;align-items:center;gap:6px;margin:4px 0 16px}
+#hq .hqLinks>*,.hTabs a{flex:1;display:grid;place-content:center;color:#0d5f56;border-radius:10px;border:1px solid #c6dbd3;background:#fbfcf8;font:600 15px/1.4 "PingFang SC","Microsoft YaHei",sans-serif;padding:5px}
 .hTabs{width:min(94%,750px);margin:4px auto 8px}.hTabs .here{color:white;background:#096659}
 #space .hTabs{width:100%}
+@media(hover:hover){#hq .hqMenu>*:hover,#hq .hqLinks>*:hover{background:#eef7ef}#hq #hqBegin:hover{background:#054f46}}
+@media(max-width:760px){#hq .hqGroups{gap:12px}#hq .hqMenu>*{gap:7px;padding:0 12px}#hq .hqMenu b{font-size:16px}#hq .hqMenu span{font-size:13px}}
+@media(max-width:660px){
+ #hq{max-width:490px;padding-top:calc(8px + env(safe-area-inset-top))}
+ #hq .hqHead{margin-bottom:10px}#hq .hqHead span{display:none}#hq .hqHead strong{font-size:19px}#hq .hqHead img{width:34px;height:34px}
+ #hq .hqCover{display:block;position:relative;padding:0 5%;border-radius:17px}
+ #hq .hqPic{position:absolute;width:38%;right:1%;top:50%;transform:translateY(-50%);pointer-events:none}
+ #hq .hqDate{font-size:13px}#hq .hqCopy h1{font-size:clamp(23px,6.8vw,32px);margin:5px 0}#hq .hqCopy p{font-size:clamp(12px,3.35vw,15px);margin-bottom:16px}
+ #hq #hqBegin{min-height:44px;font-size:15px;padding:8px 14px;border-radius:10px}
+ #hq .hqGroups{grid-template-columns:1fr;margin:16px 0;gap:16px}#hq h2{font-size:14px;margin-bottom:7px}
+ #hq .hqMenu>*{padding:0 15px;min-height:55px;gap:10px}#hq .hqMenu{border-radius:13px}
+ .hTabs{gap:4px}.hTabs a,#hq .hqLinks>*{font-size:14px;padding:5px 2px}.hTabs a{min-height:40px}
+}
+@media(max-width:360px){#hq .hqPic{width:34%}#hq .hqMenu>*{padding:0 10px;gap:7px}#hq .hqMenu span{font-size:12px}#hq .hqMenu b{font-size:15px}#hq .hqLinks>*{font-size:13px}}
+@media print{.hTabs{display:none}}
+
 #sprint .worktop{padding:15px;background:#dfeee6;border-radius:14px;margin-bottom:14px}
 #sprint .worktop progress{margin:6px 0 10px}
 #sprint .worktop button{margin:3px}
@@ -232,30 +247,78 @@ body.landing{background:#f1f5ef}
 #sprint .xspoken{font-size:16px}
 #sprint .xspoken button.xsay{font-size:21px;line-height:2}
 #sprint .xans{padding:9px 10px}
-@media(max-width:620px){
- #hq .hqCover{display:block;position:relative;padding:17px 15px;border-radius:15px}#hq .hqPic{position:absolute;width:32%;right:8px;top:16px;pointer-events:none}
- #hq .hqHead span{display:none}#hq .hqCopy h1{font-size:clamp(20px,5.7vw,30px);margin:5px 0}#hq .hqCopy b{font-size:13px}
- #hq .hqCopy p{width:66%;font-size:14px;line-height:1.55;margin-bottom:12px}#hq #hqBegin{font-size:16px;width:100%;min-height:44px}
- #hq .hqMeter{font-size:14px;margin:1px 2px 13px}
- #hq .hqMenu{gap:7px}#hq .hqMenu>*{padding:12px 10px;min-height:87px}#hq .hqMenu span{font-size:13px;line-height:1.5}#hq .hqMenu b{font-size:16px}#hq .hqMenu i{font-size:21px;top:10px;right:8px}
- #hq .hqShort>*,.hTabs a{font-size:14px;padding:5px 3px}.hTabs a{min-height:40px}
- #hq .hqPlan,#hq .hqReview{padding:12px}#hq .hqPlan>div{gap:10px}#hq .hqPlan button{padding:4px 8px;font-size:13px}#hq .hqPlan b{font-size:15px}
- #hq .hqPlan p{font-size:13px}
- #hq .hqHead{margin-bottom:10px}
-}
-@media(max-width:365px){#hq .hqShort>*{font-size:12px}#hq .hqMenu b{font-size:15px}#hq .hqMenu i{display:none}#hq .hqCopy b{font-size:12px}#hq .hqPlan>div{gap:6px}#hq .hqPlan strong{font-size:14px}#hq .hqPlan button{padding:4px}}
-@media print{.hTabs{display:none}}
-
-
 #sprint .workIndex{padding:10px 13px;border-radius:12px;background:#fffffc;border:1px solid #cee1d3;margin:12px 0}
 #sprint .workIndex summary{font-weight:600;padding:6px 0}
 #sprint .workIndex button{width:100%;border:0;border-radius:0;border-top:1px solid #e1ebe6;padding:9px 0;display:grid;grid-template-columns:72px 1fr 33px;align-items:center;text-align:left;gap:5px}
 #sprint .workIndex small{font-size:12px;color:#486962}
 #sprint .workIndex b{text-align:right;color:#9c4a26}
-</style></head>
+#sprint .examPath,#sprint .clHeading{display:flex;justify-content:space-between;align-items:center;gap:6px;font-weight:600}
+#sprint .examPath a,#sprint .classroom a{color:#08665b;text-decoration:none;padding:10px 0;display:inline-block;font-weight:600}
+#sprint .classroom{max-width:700px;margin:auto}
+#sprint .classroom [hidden]{display:none!important}
+#sprint .clHeading h2{margin:0;font-size:23px}
+#sprint .clHeading button,#sprint .clActions button{background:transparent;border:0;color:#116d60;padding:6px;font-size:14px}
+#sprint .clNav{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid #cbdcd3;margin:7px 0 14px;background:#f2f6f2;position:sticky;top:calc(60px + env(safe-area-inset-top));z-index:4}
+#sprint .clNav a{text-align:center;color:#50675c;font-size:16px;line-height:1.5;border-bottom:3px solid transparent;min-height:46px}
+#sprint .clNav a[aria-current]{color:#06655b;border-color:#08675b}
+#sprint .clNav small{font-weight:400;font-size:13px;margin-left:6px}
+#sprint .clIntro{font-size:16px;line-height:1.6;margin-bottom:14px}
+#sprint .clIntro p{font-size:14px;color:#845023;margin:5px 0 0}
+#sprint .clCard{border:1px solid #d7e4da;background:#fffefa;border-radius:15px;padding:18px 20px 10px;margin-bottom:13px}
+#sprint .clQ{display:flex;gap:12px;font-size:18px;color:#193738;white-space:pre-line;line-height:1.8;overflow-wrap:anywhere}
+#sprint .clQ small{font:bold 17px/1.85 Georgia;color:#ae5828}
+#sprint .clActions{display:flex;gap:8px;align-items:center;margin-top:8px}
+#sprint .clActions .clSee{background:#e4f2eb;padding:6px 14px}
+#sprint .clActions .clFlag{margin-left:auto;color:#587068;font-weight:400}
+#sprint .clAnswer{padding:12px 0 4px;margin-top:10px;border-top:1px dashed #c7d9cc;overflow-wrap:anywhere}
+#sprint .clAnswer small{color:#8c4e2b;font-size:14px;font-weight:600}
+#sprint .clAnswer p,#sprint .clPad p,#sprint .clGap{margin:6px 0 3px;font-size:15px}
+#sprint .clLines{display:flex;gap:5px 20px;align-items:center;flex-wrap:wrap;margin-top:6px}
+#sprint .clLines em{font:normal 14px/1.6 "Microsoft YaHei",sans-serif;color:#4c6c63;margin-right:7px}
+#sprint .clLines [lang=ja]{font-size:21px;line-height:2.15;text-align:left;color:#085c54;overflow-wrap:anywhere;white-space:normal;max-width:100%;padding:0}
+#sprint .clLines .xsay:after{content:'▶';font-size:11px;margin-left:5px;vertical-align:middle;color:#438475}
+#sprint .clChoices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:12px}
+#sprint .clChoices button{display:flex;align-items:center;text-align:left;gap:10px;color:#173f41;background:white;font-weight:500;font-size:17px}
+#sprint .clChoices b{color:#55776b;font-size:14px}
+#sprint .clChoices .clGood{background:#def1df;border-color:#27875e}
+#sprint .clChoices .clMiss{background:#fff0df;border-color:#b66435}
+#sprint .clVerdict:not(:empty){margin-top:10px;font-size:14px}
+#sprint .clPad .xlines,#sprint .clPad .xword{gap:4px;margin:8px 0;grid-template-columns:repeat(10,minmax(0,1fr));max-width:none;row-gap:10px}
+#sprint .clPad .ink-actions{display:flex;flex-wrap:wrap;gap:4px}
+#sprint .classroom .clNext{background:#07675c;color:white;padding:12px 14px;border-radius:12px;width:100%;text-align:center;margin:4px 0 10px}
+#sprint .clKana{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin-bottom:14px;text-align:center}
+#sprint .clKana>div{border-radius:8px;padding:6px 0;background:#fffcf7}
+#sprint .clKana>div.clSkip{background:#e4ece6}
+#sprint .clKana strong{display:block;font-size:20px}
+#sprint .clKana small{color:#91613c;font-size:14px}
+@media(max-width:605px){
+ #sprint .clNav small{display:block;margin:0}#sprint .clNav a{padding:6px 2px}
+ #sprint .clHeading h2{font-size:20px}#sprint .clCard{padding:14px 12px 10px}
+ #sprint .clQ{gap:7px;font-size:16px}#sprint .clQ small{font-size:15px}#sprint .clIntro{font-size:15px}
+ #sprint .clLines [lang=ja]{font-size:19px}#sprint .clLines{gap:4px 13px}
+ #sprint .clChoices button{font-size:15px;padding:5px 6px;gap:6px}
+ #sprint .clPad .xlines,#sprint .clPad .xword{grid-template-columns:repeat(5,minmax(0,1fr))}
+ #sprint .clKana strong{font-size:17px}
+}
+@media(max-width:430px){#sprint .clCard[data-cl=L11] .clChoices,#sprint .clCard[data-cl=L12] .clChoices,#sprint .clCard[data-cl=L13] .clChoices{grid-template-columns:1fr}}
+@media(max-width:360px){#sprint .clHeading h2{font-size:18px}#sprint .clKana strong{font-size:15px}#sprint .clActions{gap:1px}#sprint .clLines [lang=ja]{font-size:17px}}
+
+#sprint .clQ small{flex:none;white-space:nowrap}
+#sprint .clQ>div{min-width:0}
+#sprint .clQ .clBlank{display:inline-block;height:1em;color:transparent;border-bottom:1px solid #54726a;overflow:hidden;vertical-align:baseline;white-space:nowrap;margin:0 1px}
+#sprint .clIntro span{white-space:nowrap}
+#sprint .clCard{scroll-margin-top:calc(136px + env(safe-area-inset-top))}
+#sprint .clSheet{display:grid;grid-template-columns:repeat(6,1fr);margin:0 0 15px;background:#fffefa;border:1px solid #c3d6cd;border-radius:10px;overflow:hidden}
+#sprint .clSheet button{background:transparent;border:0;padding:3px 0;border-radius:0}
+#sprint .clSheet button+button{border-left:1px solid #dbe5de}
+#sprint .clSheet small{display:block;color:#606c64;font:13px/1.6 Arial}
+#sprint .clSheetTitle{font-size:14px;display:flex;align-items:center;justify-content:space-between;color:#49685c}
+#sprint .clSheetTitle button{border:0;background:transparent;font-size:14px;padding:6px}
+#sprint .clSheetTitle{margin-top:-12px}
+#hq .hqCover{cursor:pointer}</style></head>
 <body><header><div class="mast"><div class="brand"><img src="icon-180.png" alt=""><div><b>五十音陪练</b><small>写一遍，再默一遍</small></div></div>
  <div class="mLinks"><a id="opencoach" href="./#home">首页</a><button id="pace">语速 1×</button><button class="pen-state" aria-label="切换仅用触控笔或允许手指书写">手指 / 笔</button>
- <button id="openSettings" aria-label="笔尖设置与离线保存"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3 6h6m5 0h7M3 12h10m5 0h3M3 18h3m5 0h10"/><circle cx="11.5" cy="6" r="2"/><circle cx="15.5" cy="12" r="2"/><circle cx="8.5" cy="18" r="2"/></svg></button></div></div><div class="hTabs"><a class="" href="./#home">首页</a><a class="" href="./#work">作业</a><a class="here" href="kana.html">练字</a><a class="" href="./#book">点读</a><a class="" href="./#sprint">模拟卷</a></div><button id="xsprint" hidden>模拟卷</button><nav><button data-page="learn">五十音</button><button data-page="words">单词与注音</button><button data-page="retry">错字本 <span id="err">0</span></button><button data-page="listen">听写</button></nav></header>
+ <button id="openSettings" aria-label="笔尖设置与离线保存"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3 6h6m5 0h7M3 12h10m5 0h3M3 18h3m5 0h10"/><circle cx="11.5" cy="6" r="2"/><circle cx="15.5" cy="12" r="2"/><circle cx="8.5" cy="18" r="2"/></svg></button></div></div><div class="hTabs"><a class="" href="./#home">首页</a><a class="" href="./#class">课堂题</a><a class="" href="./#work">作业</a><a class="here" href="kana.html">练字</a><a class="" href="./#book">点读</a><a class="" href="./#mock">模拟</a></div><button id="xsprint" hidden>模拟卷</button><nav><button data-page="learn">五十音</button><button data-page="words">单词与注音</button><button data-page="retry">错字本 <span id="err">0</span></button><button data-page="listen">听写</button></nav></header>
 <main id="app"></main><aside id="toast" role="status"></aside>
 <footer><div id="saving">练习记录保存在本机当前浏览器。手写请对照范字自查。</div><details><summary>资料来源与使用说明</summary>课堂小测 38 词按订正后的写法整理。其余来自四课词表与补充词条。日语为合成示范音。听写的小格按拍划分，手写区按实际字数分格。<br>
 笔顺路径取自 <a href="https://kanjivg.tagaini.net/" target="_blank" rel="noopener">KanjiVG</a> © 2009–2026 Ulrich Apel，截取原路径后调整颜色、比例及演示方式。图形及其改编按 <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a> 共享。</details></footer>
@@ -662,7 +725,7 @@ learn();
 (()=>{
 const sel=s=>document.querySelector(s),dlg=sel('#device'),notice=sel('#cacheState'),cacheBtn=sel('#cacheIt');
 Ink.setup();
-const ID='nihongo-book-83e9a028dc',core=["index.html","kana.html","icon-180.png","icon-192.png","icon-512.png","manifest.webmanifest","scenes.webp"],long=["audio/lesson-0.mp3","audio/lesson-1.mp3","audio/lesson-2.mp3","audio/lesson-3.mp3","audio/weekly.mp3","audio/lesson-5.mp3","audio/lesson-6.mp3","audio/dict-0.mp3","audio/dict-1.mp3","audio/dict-2.mp3","audio/dict-3.mp3","audio/dict-4.mp3","audio/review.mp3"],short=["audio/j82ed3f2dfc726.mp3","audio/j5c9f8975464ad.mp3","audio/jc299474640e3c.mp3","audio/j4eb7b7e8dd3a0.mp3","audio/jfb6e4872b7202.mp3","audio/j64c37407f95a7.mp3","audio/j1b4c4cc65ff2b.mp3","audio/jd9324d1fdf316.mp3","audio/j86686c311378f.mp3","audio/j3707bab0c47b5.mp3","audio/j06716d34cc81d.mp3","audio/jbf4e36ec42389.mp3","audio/jbae8a4bd8e8f9.mp3","audio/j00ed9f08e29eb.mp3","audio/j408ae436f0e0f.mp3","audio/j15901a60a347a.mp3","audio/jb50e4b46f6081.mp3","audio/j202a6b25e725c.mp3","audio/jbf2cbaccbc436.mp3","audio/j1afad77037733.mp3","audio/j4df8398708abc.mp3","audio/j825cec98c4300.mp3","audio/j7394858d1c1b9.mp3","audio/j056cfad24eb23.mp3","audio/j7e62c71ff6cf5.mp3","audio/jee5fe18a7c760.mp3","audio/j8996011e5796d.mp3","audio/jd729bd2b2767a.mp3","audio/j8f67916a925b4.mp3","audio/jd8a8e4205aa7b.mp3","audio/j065ebce83a18e.mp3","audio/jedc16abe75a1d.mp3","audio/j6c807d0ae2cda.mp3","audio/j35104655d4d69.mp3","audio/j9da359d5199d1.mp3","audio/jc2fa87c3ddd2a.mp3","audio/j5cf428be44746.mp3","audio/j41a11f66f5409.mp3","audio/j55d42f593ce92.mp3","audio/j651d85849d501.mp3","audio/jc6abfe2635937.mp3","audio/jcfc3325ef0618.mp3","audio/j577210255a869.mp3","audio/j8e621f06c4436.mp3","audio/jea633878f249d.mp3","audio/jda6c6a6baf772.mp3","audio/jd5f1ca173fcd4.mp3","audio/j56cb721117e24.mp3","audio/j1d672f91e3ff3.mp3","audio/j00859a61c08f1.mp3","audio/j4c1fe526f3636.mp3","audio/ja2fbf25469bc1.mp3","audio/j6ad7ee833add3.mp3","audio/jc5197e840132c.mp3","audio/j412905de624a7.mp3","audio/jd1ca85a1f5c89.mp3","audio/j5e03737abb162.mp3","audio/jd4af6eb1ccdc8.mp3","audio/j2cf8934dec55b.mp3","audio/j5bbbbf8a5aff4.mp3","audio/j65429ee5e7b40.mp3","audio/jdf715d6e09679.mp3","audio/jf684fe6c107a8.mp3","audio/jbdf380ec22e51.mp3","audio/jfcd474ce77e4a.mp3","audio/j3c1a103b5b4fc.mp3","audio/j56c35c37128e4.mp3","audio/j7797100cc0f28.mp3","audio/jc8e34810b3d2d.mp3","audio/j1026aa97d77f2.mp3","audio/ja9a84e4c18450.mp3","audio/j2768d02f90986.mp3","audio/jd5725b2f8d162.mp3","audio/jc11cd8dd45632.mp3","audio/je24283733b4a6.mp3","audio/jc6be80a62e617.mp3","audio/jd4c65564c4ada.mp3","audio/j2083aa096d7eb.mp3","audio/ja3b8f9e1263bc.mp3","audio/j8a80210851143.mp3","audio/j23239011ca96d.mp3","audio/j2aa878d72ad66.mp3","audio/j090c4c1158c0d.mp3","audio/j8082c61fad553.mp3","audio/jb051252d619fc.mp3","audio/j767fe200f3be1.mp3","audio/j97de23410f243.mp3","audio/jb754a5ae0dcc6.mp3","audio/j1583ea07ca023.mp3","audio/j0adbf3139511a.mp3","audio/j8e1841b64e0fa.mp3","audio/j7069a936e85c1.mp3","audio/j012bdc51d4c22.mp3","audio/j1dc73d614c19e.mp3","audio/jd3b3fc36dfa4d.mp3","audio/j7cd8a1e2e9f2f.mp3","audio/j248349b7522f8.mp3","audio/jdeb524a5b5f80.mp3","audio/jc7eb35e4d18b3.mp3","audio/j9fe6e9cb49739.mp3","audio/j79997b44c04f1.mp3","audio/j8c8c6e6803f6f.mp3","audio/j35e4b64905cc4.mp3","audio/j32cba6c979fc7.mp3","audio/j4ec97d4fbf84e.mp3","audio/j200e0575fb28b.mp3","audio/j4af7d2dbff30e.mp3","audio/jd1b4351db075c.mp3","audio/jd27a2c8d5a254.mp3","audio/jd689cdfde2212.mp3","audio/j76ed0c2287aac.mp3","audio/j5a4cf9bffb1f4.mp3","audio/j429869337235d.mp3","audio/j994a6ef5bd87f.mp3","audio/j5348b4d2b56b7.mp3","audio/jb658c8b0f387f.mp3","audio/j6d394d8c8a269.mp3","audio/j1f4ae9397ec44.mp3","audio/jf3255b3073cf9.mp3","audio/j4c341ae8e8e9c.mp3","audio/j493879fafdb2c.mp3","audio/j1e685b43b4c43.mp3","audio/jde92f995f0490.mp3","audio/j4ca0d0546bc29.mp3","audio/j291477e39388e.mp3","audio/jf4eb2ac566a7f.mp3","audio/j022b7bdd18556.mp3","audio/ja4e764301cf7f.mp3","audio/j8e4dbe98d0667.mp3","audio/je0db4dbed72ca.mp3","audio/j05697358489e8.mp3","audio/j9d4c3cb74354f.mp3","audio/j29162a7b71700.mp3","audio/j12c7e63c32de6.mp3","audio/j5b2dcd1be2aee.mp3","audio/j1cf06bbb2c20a.mp3","audio/j3c39203c48ca0.mp3","audio/j1d9c47614e1d9.mp3","audio/jfebf6fd674676.mp3","audio/jbd7d4f6e6a128.mp3","audio/jcd482c5e54c85.mp3","audio/j8437251734e84.mp3","audio/j3a1648447bdb5.mp3","audio/j96e67cc9f7927.mp3","audio/j51fadd64d22d3.mp3","audio/j18893d90b709c.mp3","audio/jebed83d494010.mp3","audio/j37c3adc10d3ca.mp3","audio/jca492a6fbf88d.mp3","audio/j5bba783660c52.mp3","audio/j34e0114e479e8.mp3","audio/j6f7320d7bca51.mp3","audio/j40b48cfc8408d.mp3","audio/j5bcb4f2c26b68.mp3","audio/j1012a2633b918.mp3","audio/j645487fce37cf.mp3","audio/j4e126898ea37a.mp3","audio/j72c4af778869f.mp3","audio/jd4a1fcb2f7c53.mp3","audio/j01a1ee8e2c77b.mp3","audio/j434851f7718db.mp3","audio/j54921db300c9f.mp3","audio/j97687dc43dbd3.mp3","audio/j96de2a1d2f826.mp3","audio/j88be031974baa.mp3","audio/j32def039a2423.mp3","audio/j25d97de9fbc11.mp3","audio/j0754a262e6a3a.mp3","audio/je0ef1ee214c0b.mp3","audio/jde3d1ecc94b26.mp3","audio/j0d0fd2531ac75.mp3","audio/jceb4a54e2de4f.mp3","audio/j27a87259d93f8.mp3","audio/jea67c234af273.mp3","audio/j1e0b17cf5100a.mp3","audio/j17728bef111e9.mp3","audio/j850ea8378a589.mp3","audio/jc3c54579ea2ae.mp3","audio/j1119c7bdbd3b4.mp3","audio/j291e4d540757c.mp3","audio/jb7451af850f84.mp3","audio/j6e97e2f4db011.mp3","audio/jad2c747a39dde.mp3","audio/jbc46f56c925f0.mp3","audio/j77d62798cae9e.mp3","audio/ja184915ba7703.mp3","audio/je87afe612bbc7.mp3","audio/jc4af3d6a1ba6a.mp3","audio/jc9ecd97c8968e.mp3","audio/j0a56bfc0ac60f.mp3","audio/j8d87abccdd0db.mp3","audio/jed6d465baaeee.mp3","audio/j73e80b24f88ac.mp3","audio/j6453cd8fab4e3.mp3","audio/jfcdd7570a91ac.mp3","audio/je498528b8ec37.mp3","audio/jd0bfafdfa4a37.mp3","audio/jf6350f5cec8e1.mp3","audio/ja203225b0390a.mp3","audio/j6e4b9d96022f5.mp3","audio/j0a1544d655479.mp3","audio/j6cf4ce872f0c1.mp3","audio/jb300d26029819.mp3","audio/j5217807bfba47.mp3","audio/jff888e298592b.mp3","audio/j98af5c57e6a2e.mp3","audio/j5120dfff26ba4.mp3","audio/j025ebbdb456b5.mp3","audio/j5cab83c33c80c.mp3","audio/j6dd5b8537e562.mp3","audio/jfc2445e230e55.mp3","audio/j69b596c61489a.mp3","audio/j0de2f31244f2c.mp3","audio/j6c3d15edadd22.mp3","audio/j1966f0c3e0940.mp3","audio/j4d2cdc3112c99.mp3","audio/jeb5e18855e0d0.mp3","audio/j29110095d46b4.mp3","audio/j62a35da52be85.mp3","audio/j0f768bb161278.mp3","audio/ja9b65c1993ae8.mp3","audio/j9d8b7f0ee360e.mp3","audio/j18784f29397bc.mp3","audio/jf4d686dfb8617.mp3","audio/jc9f06a6312545.mp3","audio/j591cf3195c20a.mp3","audio/jbefde6ff346a0.mp3","audio/j6183ec7ec82db.mp3","audio/j13856bbf7c540.mp3","audio/jf99c2b5c538a5.mp3","audio/j18d9cd747a1bf.mp3","audio/j561867c6f768a.mp3","audio/j0cbed1b75501f.mp3","audio/jd9ccde3f8f777.mp3","audio/j8254487a7be46.mp3","audio/j3cc7ae940d522.mp3","audio/j255b4c7b72056.mp3","audio/j3d3765f5b3f72.mp3","audio/je8a14290fe7f7.mp3","audio/j80bad6ffb3a89.mp3","audio/j580d90055f8ef.mp3","audio/j3886df2ab994e.mp3","audio/j37baaa17a5333.mp3","audio/jc57b61e776bd3.mp3","audio/j04e1e6283bf0b.mp3","audio/j1049c3184e8e8.mp3","audio/j69b0d8a523d7c.mp3","audio/j7ff938e931962.mp3","audio/j98502b1443363.mp3","audio/jba6a92ca9ac88.mp3","audio/ja8f7560f87fbe.mp3","audio/j10de514f7558f.mp3","audio/j8ee358d8870df.mp3","audio/j2d67074e11e6b.mp3","audio/j96c2c50852156.mp3","audio/jd2b67f8e728e9.mp3","audio/j8d46a035f05da.mp3","audio/j984c1b0fe2386.mp3","audio/j4060a26c49c9f.mp3","audio/j2d6ff03759880.mp3","audio/jbbf7f8526b477.mp3","audio/jba3a178c52c72.mp3","audio/j7444ee42d067c.mp3","audio/j4ce6b1d5af7a6.mp3","audio/jfb0d667ed8c08.mp3","audio/j89874409b2727.mp3","audio/je2f2295f2da7e.mp3","audio/jdc4beeb726f26.mp3","audio/j858ccc7d016e6.mp3","audio/jedf60d3520db7.mp3","audio/j7ff76915f5442.mp3","audio/j5b80d8d664206.mp3","audio/j80af08a4b25f5.mp3","audio/j9a2aeaf56eff8.mp3","audio/j8331810b54382.mp3","audio/jfd8dfb83fc579.mp3","audio/jb890fa8891d08.mp3","audio/ja86d9963d7e1d.mp3","audio/jbf72e07ef4f6b.mp3","audio/j498a60e1125df.mp3","audio/jc555af262ef92.mp3","audio/j542b9a32d9b32.mp3","audio/j5e6efbc2003f0.mp3","audio/jb76783d38c00a.mp3","audio/j37a2f10fc172e.mp3","audio/jbbb05f33a6975.mp3","audio/j76cc511b13507.mp3","audio/j422694d6b7a13.mp3","audio/jcc9caa9834967.mp3","audio/j42a4fd31f4135.mp3","audio/j20f4e3d9b24e0.mp3","audio/j858bb23650b9b.mp3","audio/j2d59d2ea91348.mp3","audio/j620a038470cf7.mp3","audio/j1266ff729a8d0.mp3","audio/jae3055efee294.mp3","audio/j5d34f63d6a63a.mp3","audio/jb8020da03ae5f.mp3","audio/j91cb5276610f0.mp3","audio/ja481ff73f54df.mp3","audio/jc92b4cda8bdf5.mp3","audio/jf901585367d6f.mp3","audio/jd9303c6e4b5a0.mp3","audio/j928a35d4b2d47.mp3","audio/j1cd6656e4c92a.mp3","audio/j398c81fd469b0.mp3","audio/jdc9d031c11b39.mp3","audio/jcd244084564e6.mp3","audio/j5e0d0341e005f.mp3","audio/j802439a1b4deb.mp3","audio/j52eb3bd8e4d37.mp3","audio/j7f281eb9ed352.mp3","audio/ja882a24b66fb8.mp3","audio/jf5d23550b6b54.mp3","audio/je9cd53f2719db.mp3","audio/jb27c76edda840.mp3","audio/j66fde06ecdf5d.mp3","audio/j4f96b5d6aecd5.mp3","audio/j3fabf3f1a77d5.mp3","audio/j43f0d51abb4d0.mp3","audio/jbc3c3bd6c42fd.mp3","audio/j3487d34b060d8.mp3","audio/j20427a708c3f6.mp3","audio/jcce1862bcbd9c.mp3","audio/j0c5589abf72d8.mp3","audio/j7f4f942bf431e.mp3","audio/j75f97f586024f.mp3","audio/j9cf8f66d36c30.mp3","audio/jf7df6ac2474a3.mp3","audio/j950482b232e44.mp3","audio/j6dcfc9b79bdb8.mp3","audio/jf005cc05e14ec.mp3","audio/j8d00450c5d274.mp3","audio/j32e5c1f6480cc.mp3","audio/j85e03a8cd4d10.mp3","audio/jac3e6d2e7121b.mp3","audio/jd3d3e4e3d1608.mp3","audio/je951d898e9f71.mp3","audio/j45e061500a820.mp3","audio/j3e5b741313bcb.mp3","audio/jd4729409b4404.mp3","audio/j78b47ae41b4f8.mp3","audio/j0d73d884a9f35.mp3","audio/jb20ce68653e01.mp3","audio/j1a070a1492a71.mp3","audio/j211dddf921a23.mp3","audio/j3e35dbae3da74.mp3","audio/jd357824e8e65a.mp3","audio/j9fcf66bcb63c2.mp3","audio/ja1737936a70d8.mp3","audio/j96bbe7e673708.mp3","audio/j24d7060bada99.mp3","audio/j2fb460b795299.mp3","audio/j242e8e5c3fbc8.mp3","audio/j0ef29b925c1d1.mp3","audio/jc12140a0ffb4e.mp3","audio/j3ca5c2ce80750.mp3","audio/jac62cbc2adadd.mp3","audio/j41fa8f0546268.mp3","audio/j01dd1d4130bb0.mp3","audio/j793b833d8a251.mp3","audio/j98bd08f18ff16.mp3","audio/j2fb84bb825f84.mp3","audio/j45985db25602d.mp3","audio/jdc3e61880d43f.mp3","audio/jd671d977f5123.mp3","audio/j9d05d4a1b1d0d.mp3","audio/j88d5e5900e847.mp3","audio/j22daff09800fc.mp3","audio/jf8758bb0b840a.mp3","audio/ja3eac9936b0a2.mp3","audio/j67dba0dee1ebc.mp3","audio/j01b64b5814b8d.mp3","audio/j98017c30299e1.mp3","audio/j4743b0a6d9fa0.mp3","audio/j24afcca10e22c.mp3","audio/jcdf769849c205.mp3","audio/j74083073fe9a8.mp3","audio/ja221639ae81f3.mp3","audio/jba46c84a57508.mp3","audio/j6cc6046ae8ce4.mp3","audio/jdbc8c3de0ea56.mp3","audio/j235390f122571.mp3","audio/j6f0b069faec64.mp3","audio/j6dc0f603699bc.mp3","audio/j8755c0574f02c.mp3","audio/j0513a0e7f2dcf.mp3","audio/j203b1c40f1542.mp3","audio/jcd18d7dd34832.mp3","audio/j0e87182e61e0b.mp3","audio/j4bdd080a827c1.mp3","audio/ja1b4e92d7376d.mp3","audio/j90e6a2f3d8c75.mp3","audio/j27411a276a18c.mp3","audio/j3aec93cc92f67.mp3","audio/jc72639f29ef05.mp3","audio/j9cfa0ecabe925.mp3","audio/jb9dd59d216ff9.mp3","audio/jf4bba5643a36e.mp3","audio/ja12b39180817b.mp3","audio/jb9d1f65168fa1.mp3","audio/j858a1996f848b.mp3","audio/jc92a9d33a651a.mp3","audio/j4114d1351d54e.mp3","audio/jb1f9df0f30759.mp3","audio/j27b6a68a3360c.mp3","audio/j8e357a093d6d2.mp3","audio/j3180684101aa1.mp3","audio/j1de5a97295100.mp3","audio/j92e9d13dac681.mp3","audio/jb61dc552c3069.mp3","audio/jc427fa319081b.mp3","audio/j058b6f147da62.mp3","audio/jb90e2e1a940bd.mp3","audio/j9a67aef39dcec.mp3","audio/jb54e1f4e41135.mp3","audio/j4e8df5ad74580.mp3","audio/j3cf1c4713c0d2.mp3","audio/jf5e08e5101eca.mp3","audio/j23a32f106a4ef.mp3","audio/j4e046b58fc65f.mp3","audio/j1afc61468ac39.mp3","audio/jb3a79104b385f.mp3","audio/j8d396db58a534.mp3","audio/j7269c3d52902e.mp3","audio/j4b1288c85eaaa.mp3","audio/jd57207655b684.mp3","audio/j6f08bb70da36e.mp3","audio/j0f5ff6630ecb8.mp3","audio/j4a4fb9af94a6a.mp3","audio/j11fb5d289abce.mp3","audio/jf1916d4c675ee.mp3","audio/j1c1894b69756d.mp3","audio/j3f5b4e6556fa6.mp3","audio/j51625d909cf36.mp3","audio/j26bc84961cad3.mp3","audio/jd287d055b1664.mp3","audio/j07c4e81b27751.mp3","audio/j370c51c595cb5.mp3","audio/j699336a727add.mp3","audio/j1c7fff2e2e56d.mp3","audio/j547d467b1fb1e.mp3","audio/jdfb06cbf112ea.mp3","audio/j1f819272ac2b4.mp3","audio/j7b72e1d41a0cc.mp3","audio/j70180c6e829e3.mp3","audio/jc704070ba8aae.mp3","audio/j0860415d57326.mp3","audio/j633ed50f39766.mp3","audio/j973f3fb49e258.mp3","audio/jea738db6adf5c.mp3","audio/j39ee03daa8a91.mp3","audio/j543a5a80c9668.mp3","audio/j0d9558781df23.mp3","audio/j6db43f43a9e7a.mp3","audio/j35e78f55d014f.mp3","audio/j8cf44fafbf935.mp3","audio/jecaf215b03811.mp3","audio/j55ab764826fe5.mp3","audio/jf309e91869f74.mp3","audio/j1fa8610d0f89f.mp3","audio/j5c7866a75081d.mp3","audio/j17b912b634f34.mp3","audio/je0fe8f456d1a8.mp3","audio/j66abca6738d55.mp3","audio/j25567f8581d32.mp3","audio/j11c8fca7e223c.mp3","audio/ja4b6ee78a8b9c.mp3","audio/jafbd6d8d88633.mp3","audio/j5a3c5f71eeac3.mp3","audio/jeabdada4abd08.mp3","audio/j800001ba24419.mp3","audio/j920ea42f738cb.mp3","audio/je50a81f173437.mp3","audio/jc302e5136b379.mp3","audio/j228babe8a2b32.mp3","audio/j1897fde1bda43.mp3","audio/j7870e04ffce23.mp3","audio/jb7d218a879c52.mp3","audio/j224bac6e26730.mp3","audio/je7ff373081e32.mp3","audio/j57be709e0057a.mp3","audio/jcda3c32ad51c5.mp3","audio/jd7c91d6037b74.mp3","audio/jb779f7ca014dc.mp3","audio/j004a48fbe8b68.mp3","audio/j014a3f57f7d6d.mp3","audio/j16596b505a50a.mp3","audio/j613bfd4d393fa.mp3","audio/j4205b176ccb43.mp3","audio/jbe83b76cc2a4d.mp3","audio/j56caed973ccc9.mp3","audio/jf4b1936b09273.mp3","audio/j255152449334a.mp3","audio/jcc7fc9b29306d.mp3","audio/j95206a00f9d14.mp3","audio/j8ab28d9b2e2d9.mp3","audio/j0538dc2fc764d.mp3","audio/jdc3bc67a4cc04.mp3","audio/j9ba2313c1548b.mp3","audio/j26554faeec829.mp3","audio/jc2685d4029a9c.mp3","audio/j130437aaca6ad.mp3","audio/je25d9407dc584.mp3","audio/j735212c513c0c.mp3","audio/j45cd9c5eb849d.mp3","audio/j7e12821a5ba3d.mp3","audio/j2becee003f374.mp3","audio/jd9d635a1dee76.mp3","audio/jf8f923b6e74c5.mp3","audio/j4371b3ac1a9e5.mp3","audio/j3ede10d234ddd.mp3","audio/j4f2f8c1abbc34.mp3","audio/jc38855c69b2ae.mp3","audio/j166bde68c1d18.mp3","audio/jf257b76e52df4.mp3","audio/jad4bf5b4a3ca0.mp3","audio/j765c168f26539.mp3","audio/jbdf29ed13b8af.mp3","audio/jeb66a2be2a546.mp3","audio/j4ef58163a0261.mp3","audio/j3a520988de520.mp3","audio/ja58854be38faa.mp3","audio/j1051e3835e095.mp3","audio/je4996b3caa335.mp3","audio/j99edebc7fb942.mp3","audio/jdccf852537589.mp3","audio/jee024386364d5.mp3","audio/jf8ce7709f220c.mp3","audio/jc20065285c253.mp3","audio/j7df9bda07018d.mp3","audio/jf01ec305f0015.mp3","audio/jf716fa7e72c1a.mp3","audio/j2ce14d542086f.mp3","audio/j28b30462e13ad.mp3","audio/j8ce1d482c2b17.mp3","audio/j6a89c58247a76.mp3","audio/j767ddd111adff.mp3","audio/j51758bd380440.mp3","audio/j7e867487da8f6.mp3","audio/j9e553cd085975.mp3","audio/j78213926e9e97.mp3","audio/j23f8625e5ad9d.mp3","audio/j798d7507c4ce5.mp3","audio/je976de93d13e0.mp3","audio/j7a83e6d456123.mp3","audio/j48ea989975b4f.mp3","audio/jff3e34cf6318a.mp3"];
+const ID='nihongo-book-f3dbe7297a',core=["index.html","kana.html","icon-180.png","icon-192.png","icon-512.png","manifest.webmanifest","scenes.webp"],long=["audio/lesson-0.mp3","audio/lesson-1.mp3","audio/lesson-2.mp3","audio/lesson-3.mp3","audio/weekly.mp3","audio/lesson-5.mp3","audio/lesson-6.mp3","audio/dict-0.mp3","audio/dict-1.mp3","audio/dict-2.mp3","audio/dict-3.mp3","audio/dict-4.mp3","audio/review.mp3"],short=["audio/j82ed3f2dfc726.mp3","audio/j5c9f8975464ad.mp3","audio/jc299474640e3c.mp3","audio/j4eb7b7e8dd3a0.mp3","audio/jfb6e4872b7202.mp3","audio/j64c37407f95a7.mp3","audio/j1b4c4cc65ff2b.mp3","audio/jd9324d1fdf316.mp3","audio/j86686c311378f.mp3","audio/j3707bab0c47b5.mp3","audio/j06716d34cc81d.mp3","audio/jbf4e36ec42389.mp3","audio/jbae8a4bd8e8f9.mp3","audio/j00ed9f08e29eb.mp3","audio/j408ae436f0e0f.mp3","audio/j15901a60a347a.mp3","audio/jb50e4b46f6081.mp3","audio/j202a6b25e725c.mp3","audio/jbf2cbaccbc436.mp3","audio/j1afad77037733.mp3","audio/j4df8398708abc.mp3","audio/j825cec98c4300.mp3","audio/j7394858d1c1b9.mp3","audio/j056cfad24eb23.mp3","audio/j7e62c71ff6cf5.mp3","audio/jee5fe18a7c760.mp3","audio/j8996011e5796d.mp3","audio/jd729bd2b2767a.mp3","audio/j8f67916a925b4.mp3","audio/jd8a8e4205aa7b.mp3","audio/j065ebce83a18e.mp3","audio/jedc16abe75a1d.mp3","audio/j6c807d0ae2cda.mp3","audio/j35104655d4d69.mp3","audio/j9da359d5199d1.mp3","audio/jc2fa87c3ddd2a.mp3","audio/j5cf428be44746.mp3","audio/j41a11f66f5409.mp3","audio/j55d42f593ce92.mp3","audio/j651d85849d501.mp3","audio/jc6abfe2635937.mp3","audio/jcfc3325ef0618.mp3","audio/j577210255a869.mp3","audio/j8e621f06c4436.mp3","audio/jea633878f249d.mp3","audio/jda6c6a6baf772.mp3","audio/jd5f1ca173fcd4.mp3","audio/j56cb721117e24.mp3","audio/j1d672f91e3ff3.mp3","audio/j00859a61c08f1.mp3","audio/j4c1fe526f3636.mp3","audio/ja2fbf25469bc1.mp3","audio/j6ad7ee833add3.mp3","audio/jc5197e840132c.mp3","audio/j412905de624a7.mp3","audio/jd1ca85a1f5c89.mp3","audio/j5e03737abb162.mp3","audio/jd4af6eb1ccdc8.mp3","audio/j2cf8934dec55b.mp3","audio/j5bbbbf8a5aff4.mp3","audio/j65429ee5e7b40.mp3","audio/jdf715d6e09679.mp3","audio/jf684fe6c107a8.mp3","audio/jbdf380ec22e51.mp3","audio/jfcd474ce77e4a.mp3","audio/j3c1a103b5b4fc.mp3","audio/j56c35c37128e4.mp3","audio/j7797100cc0f28.mp3","audio/jc8e34810b3d2d.mp3","audio/j1026aa97d77f2.mp3","audio/ja9a84e4c18450.mp3","audio/j2768d02f90986.mp3","audio/jd5725b2f8d162.mp3","audio/jc11cd8dd45632.mp3","audio/je24283733b4a6.mp3","audio/jc6be80a62e617.mp3","audio/jd4c65564c4ada.mp3","audio/j2083aa096d7eb.mp3","audio/ja3b8f9e1263bc.mp3","audio/j8a80210851143.mp3","audio/j23239011ca96d.mp3","audio/j2aa878d72ad66.mp3","audio/j090c4c1158c0d.mp3","audio/j8082c61fad553.mp3","audio/jb051252d619fc.mp3","audio/j767fe200f3be1.mp3","audio/j97de23410f243.mp3","audio/jb754a5ae0dcc6.mp3","audio/j1583ea07ca023.mp3","audio/j0adbf3139511a.mp3","audio/j8e1841b64e0fa.mp3","audio/j7069a936e85c1.mp3","audio/j012bdc51d4c22.mp3","audio/j1dc73d614c19e.mp3","audio/jd3b3fc36dfa4d.mp3","audio/j7cd8a1e2e9f2f.mp3","audio/j248349b7522f8.mp3","audio/jdeb524a5b5f80.mp3","audio/jc7eb35e4d18b3.mp3","audio/j9fe6e9cb49739.mp3","audio/j79997b44c04f1.mp3","audio/j8c8c6e6803f6f.mp3","audio/j35e4b64905cc4.mp3","audio/j32cba6c979fc7.mp3","audio/j4ec97d4fbf84e.mp3","audio/j200e0575fb28b.mp3","audio/j4af7d2dbff30e.mp3","audio/jd1b4351db075c.mp3","audio/jd27a2c8d5a254.mp3","audio/jd689cdfde2212.mp3","audio/j76ed0c2287aac.mp3","audio/j5a4cf9bffb1f4.mp3","audio/j429869337235d.mp3","audio/j994a6ef5bd87f.mp3","audio/j5348b4d2b56b7.mp3","audio/jb658c8b0f387f.mp3","audio/j6d394d8c8a269.mp3","audio/j1f4ae9397ec44.mp3","audio/jf3255b3073cf9.mp3","audio/j4c341ae8e8e9c.mp3","audio/j493879fafdb2c.mp3","audio/j1e685b43b4c43.mp3","audio/jde92f995f0490.mp3","audio/j4ca0d0546bc29.mp3","audio/j291477e39388e.mp3","audio/jf4eb2ac566a7f.mp3","audio/j022b7bdd18556.mp3","audio/ja4e764301cf7f.mp3","audio/j8e4dbe98d0667.mp3","audio/je0db4dbed72ca.mp3","audio/j05697358489e8.mp3","audio/j9d4c3cb74354f.mp3","audio/j29162a7b71700.mp3","audio/j12c7e63c32de6.mp3","audio/j5b2dcd1be2aee.mp3","audio/j1cf06bbb2c20a.mp3","audio/j3c39203c48ca0.mp3","audio/j1d9c47614e1d9.mp3","audio/jfebf6fd674676.mp3","audio/jbd7d4f6e6a128.mp3","audio/jcd482c5e54c85.mp3","audio/j8437251734e84.mp3","audio/j3a1648447bdb5.mp3","audio/j96e67cc9f7927.mp3","audio/j51fadd64d22d3.mp3","audio/j18893d90b709c.mp3","audio/jebed83d494010.mp3","audio/j37c3adc10d3ca.mp3","audio/jca492a6fbf88d.mp3","audio/j5bba783660c52.mp3","audio/j34e0114e479e8.mp3","audio/j6f7320d7bca51.mp3","audio/j40b48cfc8408d.mp3","audio/j5bcb4f2c26b68.mp3","audio/j1012a2633b918.mp3","audio/j645487fce37cf.mp3","audio/j4e126898ea37a.mp3","audio/j72c4af778869f.mp3","audio/jd4a1fcb2f7c53.mp3","audio/j01a1ee8e2c77b.mp3","audio/j434851f7718db.mp3","audio/j54921db300c9f.mp3","audio/j97687dc43dbd3.mp3","audio/j96de2a1d2f826.mp3","audio/j88be031974baa.mp3","audio/j32def039a2423.mp3","audio/j25d97de9fbc11.mp3","audio/j0754a262e6a3a.mp3","audio/je0ef1ee214c0b.mp3","audio/jde3d1ecc94b26.mp3","audio/j0d0fd2531ac75.mp3","audio/jceb4a54e2de4f.mp3","audio/j27a87259d93f8.mp3","audio/jea67c234af273.mp3","audio/j1e0b17cf5100a.mp3","audio/j17728bef111e9.mp3","audio/j850ea8378a589.mp3","audio/jc3c54579ea2ae.mp3","audio/j1119c7bdbd3b4.mp3","audio/j291e4d540757c.mp3","audio/jb7451af850f84.mp3","audio/j6e97e2f4db011.mp3","audio/jad2c747a39dde.mp3","audio/jbc46f56c925f0.mp3","audio/j77d62798cae9e.mp3","audio/ja184915ba7703.mp3","audio/je87afe612bbc7.mp3","audio/jc4af3d6a1ba6a.mp3","audio/jc9ecd97c8968e.mp3","audio/j0a56bfc0ac60f.mp3","audio/j8d87abccdd0db.mp3","audio/jed6d465baaeee.mp3","audio/j73e80b24f88ac.mp3","audio/j6453cd8fab4e3.mp3","audio/jfcdd7570a91ac.mp3","audio/je498528b8ec37.mp3","audio/jd0bfafdfa4a37.mp3","audio/jf6350f5cec8e1.mp3","audio/ja203225b0390a.mp3","audio/j6e4b9d96022f5.mp3","audio/j0a1544d655479.mp3","audio/j6cf4ce872f0c1.mp3","audio/jb300d26029819.mp3","audio/j5217807bfba47.mp3","audio/jff888e298592b.mp3","audio/j98af5c57e6a2e.mp3","audio/j5120dfff26ba4.mp3","audio/j025ebbdb456b5.mp3","audio/j5cab83c33c80c.mp3","audio/j6dd5b8537e562.mp3","audio/jfc2445e230e55.mp3","audio/j69b596c61489a.mp3","audio/j0de2f31244f2c.mp3","audio/j6c3d15edadd22.mp3","audio/j1966f0c3e0940.mp3","audio/j4d2cdc3112c99.mp3","audio/jeb5e18855e0d0.mp3","audio/j29110095d46b4.mp3","audio/j62a35da52be85.mp3","audio/j0f768bb161278.mp3","audio/ja9b65c1993ae8.mp3","audio/j9d8b7f0ee360e.mp3","audio/j18784f29397bc.mp3","audio/jf4d686dfb8617.mp3","audio/jc9f06a6312545.mp3","audio/j591cf3195c20a.mp3","audio/jbefde6ff346a0.mp3","audio/j6183ec7ec82db.mp3","audio/j13856bbf7c540.mp3","audio/jf99c2b5c538a5.mp3","audio/j18d9cd747a1bf.mp3","audio/j561867c6f768a.mp3","audio/j0cbed1b75501f.mp3","audio/jd9ccde3f8f777.mp3","audio/j8254487a7be46.mp3","audio/j3cc7ae940d522.mp3","audio/j255b4c7b72056.mp3","audio/j3d3765f5b3f72.mp3","audio/je8a14290fe7f7.mp3","audio/j80bad6ffb3a89.mp3","audio/j580d90055f8ef.mp3","audio/j3886df2ab994e.mp3","audio/j37baaa17a5333.mp3","audio/jc57b61e776bd3.mp3","audio/j04e1e6283bf0b.mp3","audio/j1049c3184e8e8.mp3","audio/j69b0d8a523d7c.mp3","audio/j7ff938e931962.mp3","audio/j98502b1443363.mp3","audio/jba6a92ca9ac88.mp3","audio/ja8f7560f87fbe.mp3","audio/j10de514f7558f.mp3","audio/j8ee358d8870df.mp3","audio/j2d67074e11e6b.mp3","audio/j96c2c50852156.mp3","audio/jd2b67f8e728e9.mp3","audio/j8d46a035f05da.mp3","audio/j984c1b0fe2386.mp3","audio/j4060a26c49c9f.mp3","audio/j2d6ff03759880.mp3","audio/jbbf7f8526b477.mp3","audio/jba3a178c52c72.mp3","audio/j7444ee42d067c.mp3","audio/j4ce6b1d5af7a6.mp3","audio/jfb0d667ed8c08.mp3","audio/j89874409b2727.mp3","audio/je2f2295f2da7e.mp3","audio/jdc4beeb726f26.mp3","audio/j858ccc7d016e6.mp3","audio/jedf60d3520db7.mp3","audio/j7ff76915f5442.mp3","audio/j5b80d8d664206.mp3","audio/j80af08a4b25f5.mp3","audio/j9a2aeaf56eff8.mp3","audio/j8331810b54382.mp3","audio/jfd8dfb83fc579.mp3","audio/jb890fa8891d08.mp3","audio/ja86d9963d7e1d.mp3","audio/jbf72e07ef4f6b.mp3","audio/j498a60e1125df.mp3","audio/jc555af262ef92.mp3","audio/j542b9a32d9b32.mp3","audio/j5e6efbc2003f0.mp3","audio/jb76783d38c00a.mp3","audio/j37a2f10fc172e.mp3","audio/jbbb05f33a6975.mp3","audio/j76cc511b13507.mp3","audio/j422694d6b7a13.mp3","audio/jcc9caa9834967.mp3","audio/j42a4fd31f4135.mp3","audio/j20f4e3d9b24e0.mp3","audio/j858bb23650b9b.mp3","audio/j2d59d2ea91348.mp3","audio/j620a038470cf7.mp3","audio/j1266ff729a8d0.mp3","audio/jae3055efee294.mp3","audio/j5d34f63d6a63a.mp3","audio/jb8020da03ae5f.mp3","audio/j91cb5276610f0.mp3","audio/ja481ff73f54df.mp3","audio/jc92b4cda8bdf5.mp3","audio/jf901585367d6f.mp3","audio/jd9303c6e4b5a0.mp3","audio/j928a35d4b2d47.mp3","audio/j1cd6656e4c92a.mp3","audio/j398c81fd469b0.mp3","audio/jdc9d031c11b39.mp3","audio/jcd244084564e6.mp3","audio/j5e0d0341e005f.mp3","audio/j802439a1b4deb.mp3","audio/j52eb3bd8e4d37.mp3","audio/j7f281eb9ed352.mp3","audio/ja882a24b66fb8.mp3","audio/jf5d23550b6b54.mp3","audio/je9cd53f2719db.mp3","audio/jb27c76edda840.mp3","audio/j66fde06ecdf5d.mp3","audio/j4f96b5d6aecd5.mp3","audio/j3fabf3f1a77d5.mp3","audio/j43f0d51abb4d0.mp3","audio/jbc3c3bd6c42fd.mp3","audio/j3487d34b060d8.mp3","audio/j20427a708c3f6.mp3","audio/jcce1862bcbd9c.mp3","audio/j0c5589abf72d8.mp3","audio/j7f4f942bf431e.mp3","audio/j75f97f586024f.mp3","audio/j9cf8f66d36c30.mp3","audio/jf7df6ac2474a3.mp3","audio/j950482b232e44.mp3","audio/j6dcfc9b79bdb8.mp3","audio/jf005cc05e14ec.mp3","audio/j8d00450c5d274.mp3","audio/j32e5c1f6480cc.mp3","audio/j85e03a8cd4d10.mp3","audio/jac3e6d2e7121b.mp3","audio/jd3d3e4e3d1608.mp3","audio/je951d898e9f71.mp3","audio/j45e061500a820.mp3","audio/j3e5b741313bcb.mp3","audio/jd4729409b4404.mp3","audio/j78b47ae41b4f8.mp3","audio/j0d73d884a9f35.mp3","audio/jb20ce68653e01.mp3","audio/j1a070a1492a71.mp3","audio/j211dddf921a23.mp3","audio/j3e35dbae3da74.mp3","audio/jd357824e8e65a.mp3","audio/j9fcf66bcb63c2.mp3","audio/ja1737936a70d8.mp3","audio/j96bbe7e673708.mp3","audio/j24d7060bada99.mp3","audio/j2fb460b795299.mp3","audio/j242e8e5c3fbc8.mp3","audio/j0ef29b925c1d1.mp3","audio/jc12140a0ffb4e.mp3","audio/j3ca5c2ce80750.mp3","audio/jac62cbc2adadd.mp3","audio/j41fa8f0546268.mp3","audio/j01dd1d4130bb0.mp3","audio/j793b833d8a251.mp3","audio/j98bd08f18ff16.mp3","audio/j2fb84bb825f84.mp3","audio/j45985db25602d.mp3","audio/jdc3e61880d43f.mp3","audio/jd671d977f5123.mp3","audio/j9d05d4a1b1d0d.mp3","audio/j88d5e5900e847.mp3","audio/j22daff09800fc.mp3","audio/jf8758bb0b840a.mp3","audio/ja3eac9936b0a2.mp3","audio/j67dba0dee1ebc.mp3","audio/j01b64b5814b8d.mp3","audio/j98017c30299e1.mp3","audio/j4743b0a6d9fa0.mp3","audio/j24afcca10e22c.mp3","audio/jcdf769849c205.mp3","audio/j74083073fe9a8.mp3","audio/ja221639ae81f3.mp3","audio/jba46c84a57508.mp3","audio/j6cc6046ae8ce4.mp3","audio/jdbc8c3de0ea56.mp3","audio/j235390f122571.mp3","audio/j6f0b069faec64.mp3","audio/j6dc0f603699bc.mp3","audio/j8755c0574f02c.mp3","audio/j0513a0e7f2dcf.mp3","audio/j203b1c40f1542.mp3","audio/jcd18d7dd34832.mp3","audio/j0e87182e61e0b.mp3","audio/j4bdd080a827c1.mp3","audio/ja1b4e92d7376d.mp3","audio/j90e6a2f3d8c75.mp3","audio/j27411a276a18c.mp3","audio/j3aec93cc92f67.mp3","audio/jc72639f29ef05.mp3","audio/j9cfa0ecabe925.mp3","audio/jb9dd59d216ff9.mp3","audio/jf4bba5643a36e.mp3","audio/ja12b39180817b.mp3","audio/jb9d1f65168fa1.mp3","audio/j858a1996f848b.mp3","audio/jc92a9d33a651a.mp3","audio/j4114d1351d54e.mp3","audio/jb1f9df0f30759.mp3","audio/j27b6a68a3360c.mp3","audio/j8e357a093d6d2.mp3","audio/j3180684101aa1.mp3","audio/j1de5a97295100.mp3","audio/j92e9d13dac681.mp3","audio/jb61dc552c3069.mp3","audio/jc427fa319081b.mp3","audio/j058b6f147da62.mp3","audio/jb90e2e1a940bd.mp3","audio/j9a67aef39dcec.mp3","audio/jb54e1f4e41135.mp3","audio/j4e8df5ad74580.mp3","audio/j3cf1c4713c0d2.mp3","audio/jf5e08e5101eca.mp3","audio/j23a32f106a4ef.mp3","audio/j4e046b58fc65f.mp3","audio/j1afc61468ac39.mp3","audio/jb3a79104b385f.mp3","audio/j8d396db58a534.mp3","audio/j7269c3d52902e.mp3","audio/j4b1288c85eaaa.mp3","audio/jd57207655b684.mp3","audio/j6f08bb70da36e.mp3","audio/j0f5ff6630ecb8.mp3","audio/j4a4fb9af94a6a.mp3","audio/j11fb5d289abce.mp3","audio/jf1916d4c675ee.mp3","audio/j1c1894b69756d.mp3","audio/j3f5b4e6556fa6.mp3","audio/j51625d909cf36.mp3","audio/j26bc84961cad3.mp3","audio/jd287d055b1664.mp3","audio/j07c4e81b27751.mp3","audio/j370c51c595cb5.mp3","audio/j699336a727add.mp3","audio/j1c7fff2e2e56d.mp3","audio/j547d467b1fb1e.mp3","audio/jdfb06cbf112ea.mp3","audio/j1f819272ac2b4.mp3","audio/j7b72e1d41a0cc.mp3","audio/j70180c6e829e3.mp3","audio/jc704070ba8aae.mp3","audio/j0860415d57326.mp3","audio/j633ed50f39766.mp3","audio/j973f3fb49e258.mp3","audio/jea738db6adf5c.mp3","audio/j39ee03daa8a91.mp3","audio/j543a5a80c9668.mp3","audio/j0d9558781df23.mp3","audio/j6db43f43a9e7a.mp3","audio/j35e78f55d014f.mp3","audio/j8cf44fafbf935.mp3","audio/jecaf215b03811.mp3","audio/j55ab764826fe5.mp3","audio/jf309e91869f74.mp3","audio/j1fa8610d0f89f.mp3","audio/j5c7866a75081d.mp3","audio/j17b912b634f34.mp3","audio/je0fe8f456d1a8.mp3","audio/j66abca6738d55.mp3","audio/j25567f8581d32.mp3","audio/j11c8fca7e223c.mp3","audio/ja4b6ee78a8b9c.mp3","audio/jafbd6d8d88633.mp3","audio/j5a3c5f71eeac3.mp3","audio/jeabdada4abd08.mp3","audio/j800001ba24419.mp3","audio/j920ea42f738cb.mp3","audio/je50a81f173437.mp3","audio/jc302e5136b379.mp3","audio/j228babe8a2b32.mp3","audio/j1897fde1bda43.mp3","audio/j7870e04ffce23.mp3","audio/jb7d218a879c52.mp3","audio/j224bac6e26730.mp3","audio/je7ff373081e32.mp3","audio/j57be709e0057a.mp3","audio/jcda3c32ad51c5.mp3","audio/jd7c91d6037b74.mp3","audio/jb779f7ca014dc.mp3","audio/j004a48fbe8b68.mp3","audio/j014a3f57f7d6d.mp3","audio/j16596b505a50a.mp3","audio/j613bfd4d393fa.mp3","audio/j4205b176ccb43.mp3","audio/jbe83b76cc2a4d.mp3","audio/j56caed973ccc9.mp3","audio/jf4b1936b09273.mp3","audio/j255152449334a.mp3","audio/jcc7fc9b29306d.mp3","audio/j95206a00f9d14.mp3","audio/j8ab28d9b2e2d9.mp3","audio/j0538dc2fc764d.mp3","audio/jdc3bc67a4cc04.mp3","audio/j9ba2313c1548b.mp3","audio/j26554faeec829.mp3","audio/jc2685d4029a9c.mp3","audio/j130437aaca6ad.mp3","audio/je25d9407dc584.mp3","audio/j735212c513c0c.mp3","audio/j45cd9c5eb849d.mp3","audio/j7e12821a5ba3d.mp3","audio/j2becee003f374.mp3","audio/jd9d635a1dee76.mp3","audio/jf8f923b6e74c5.mp3","audio/j4371b3ac1a9e5.mp3","audio/j3ede10d234ddd.mp3","audio/j4f2f8c1abbc34.mp3","audio/jc38855c69b2ae.mp3","audio/j166bde68c1d18.mp3","audio/jf257b76e52df4.mp3","audio/jad4bf5b4a3ca0.mp3","audio/j765c168f26539.mp3","audio/jbdf29ed13b8af.mp3","audio/jeb66a2be2a546.mp3","audio/j4ef58163a0261.mp3","audio/j3a520988de520.mp3","audio/ja58854be38faa.mp3","audio/j1051e3835e095.mp3","audio/je4996b3caa335.mp3","audio/j99edebc7fb942.mp3","audio/jdccf852537589.mp3","audio/jee024386364d5.mp3","audio/jf8ce7709f220c.mp3","audio/jc20065285c253.mp3","audio/j7df9bda07018d.mp3","audio/jf01ec305f0015.mp3","audio/jf716fa7e72c1a.mp3","audio/j2ce14d542086f.mp3","audio/j28b30462e13ad.mp3","audio/j8ce1d482c2b17.mp3","audio/j6a89c58247a76.mp3","audio/j767ddd111adff.mp3","audio/j51758bd380440.mp3","audio/j7e867487da8f6.mp3","audio/j9e553cd085975.mp3","audio/j78213926e9e97.mp3","audio/j23f8625e5ad9d.mp3","audio/j798d7507c4ce5.mp3","audio/je976de93d13e0.mp3","audio/j7a83e6d456123.mp3","audio/j48ea989975b4f.mp3","audio/jff3e34cf6318a.mp3"];
 let ready=null;
 function setMessage(t){notice.textContent=t}
 sel('#openSettings').onclick=()=>{dlg.showModal()};
@@ -748,10 +811,10 @@ const title=(h,t='')=>'<h2>'+h+'</h2>'+(t?'<p>'+t+'</p>':'');
 const note=t=>'<div class="xnote">'+t+'</div>';
 const tabs=(l,active,cmd)=>'<div class="xtabs">'+l.map((x,i)=>btn(cmd+i,x,active===i?'xgo':'')).join('')+'</div>';
 function clear(){many('canvas',pane).forEach(c=>c.width=1);savePad=null;stopX()}
-function render(s,m){clear();mode=m;pane.innerHTML=s;root.scrollTop=0;q('#shome').textContent=inWork?'‹ 回作业':'‹ 回模拟卷';q('#shome').hidden=m==='home'}
+function render(s,m){clear();mode=m;pane.innerHTML=s;root.scrollTop=0;q('#sclose').textContent='回首页';q('#shome').textContent=inWork?'‹ 回作业':'‹ 回模拟卷';q('#shome').hidden=['home','class','work','workempty'].includes(m)||['ref','repeat','table'].includes(location.hash.slice(1))&&!inWork}
 function home(){
  let count=db.bad.length,progress=Object.keys(historyPaper().picked).length;
- render(tabs(['A 卷 · 课堂重点','B 卷 · 作业变式'],currentPaper,'paper')+'<section class="xhero"><small>语音入门　/　初级上 1—4 课</small><h2>'+(currentPaper?'把作业换个问法':'考前一小时')+'</h2><p>'+(currentPaper?'从作业里的词和句型出发，换人物、地点和问法。翻译核对时可展开原题。':'按课堂说明练四类题。单选填到答题表，翻译给汉字标注读音。')+'</p>'+btn('ref','速记表　亲属 · 星期 · 地点 →')+'</section>'+
+ render('<div class="examPath">自编模拟卷 <a href="#class">查看老师课堂原题 →</a></div>'+tabs(['A 卷 · 课堂变式','B 卷 · 作业变式'],currentPaper,'paper')+'<section class="xhero"><small>语音入门　/　初级上 1—4 课</small><h2>'+(currentPaper?'把作业换个问法':'按课堂题型练一遍')+'</h2><p>'+(currentPaper?'从作业里的词和句型出发，换人物、地点和问法。翻译核对时可展开原题。':'按课堂说明练四类题。单选填到答题表，翻译给汉字标注读音。')+'</p>'+btn('ref','速记表　亲属 · 星期 · 地点 →')+'</section>'+
  [['kana','01','补全假名表','10 分钟 · 平片互写','20'],['fill','02','填空与上方注音','15 分钟 · 25 空','25'],['mc','03','四选一','10 分钟 · '+(historyPaper().examDone?'查看解析':progress?'已填 '+progress+' / 25':'练习填答题表'),'25'],['tr','04','中译日','20 分钟 · 15 句','30']].map(([act,n,t,d,score])=>btn(act,'<b>'+n+'</b><span>'+t+'<small>'+d+'</small></span><strong>'+score+' 分 ›</strong>','xrow')).join('')+
  '<div class="xbar">'+btn('retry','只练错题 · '+count,'xgo')+btn('kin','亲属互考')+btn('dates','星期听写')+btn('loc','地点注音')+'</div>'+
  note('单选要把字母填进表格。翻译先写正文，再在每组汉字的正上方补读音。'+speak('[銀行:ぎんこう]')+' 要标，ホテル直接写。')+
@@ -836,6 +899,7 @@ function paper(which){
  currentPaper=which;inWork=false;home()
 }
 function dispatchHub(cmd){
+ if(cmd.startsWith('cls-')){classAction(cmd);return true}
  if(cmd.startsWith('itemH')){group([cmd.slice(4)],0,false);return true}
  if(cmd==='openwork'){work();return true}
  if(cmd==='workcontinue'){group(db.round.ids,db.round.at);return true}
@@ -850,6 +914,7 @@ function launchHub(section){
  if(!root.open)root.showModal();
  many('audio').forEach(el=>el.pause());
  inWork=false;currentPaper=0;
+ if(section==='sprint'||classRoutes.includes(section)){classPage(Math.max(0,classRoutes.indexOf(section)));return}
  if(section==='work'){work();return}
  if(section==='key'){inWork=true;group(overlaps);return}
  if(section==='repeat'){start('retry');return}
@@ -863,15 +928,126 @@ window.openPanel=launchHub;
 window.workProgress=()=>[list.slice(0,62).filter(id=>db.done[id]).length,db.bad.length,db.round?.ids?.[db.round.at]];
 
 
+// Only the examples shown in class. Keep the original alternatives independent of the two papers.
+const classRoutes=['class','choice','translate','kanaInfo'];
+const classTabs=['填空','单选','翻译','补表'];
+const classPad={},classPicked={};
+const classMC=[
+ ['（文化）＿＿＿＿は関東にあるのではなく、関西の都市です。','東京 箱根 横浜 神戸','D',X.extra[8][1],'先找「関西の都市」，意思是“关西的城市”。神户在关西，东京、箱根、横滨都在关东。'],
+ ['あの人は＿＿＿＿です。','りゅうがくせい りゅうかくせい りゅうがくせん りゅうかくせん','A',X.extra[5][1],'那个人是留学生。拆成 りゅう・がく・せい，先找带两点的 が，再看最后一个字是不是 い。'],
+ ['＿＿＿＿は　あそこです。','ようべんきょく ゆうびんきょく ようびんきゃく ゆうびんきゃく','B',X.place[3][1],'邮局在那边。郵读 ゆう，便读 びん，局读 きょく。最后的小字是 ょ。'],
+ ['＿＿＿＿は　いりぐちの隣です。','エスカベーター エスカレーダー エスカレーター エスカレイター','C',X.extra[4][1],'自动扶梯在入口旁。拆成 エスカ・レー・ター。レ 和 タ 后面各有一条长音线，タ 右上角留空。'],
+ ['この＿＿＿＿は　500円です。','ちず くに かた ひと','A',X.extra[6][1],'这张地图 500 日元。先看标价，四个词里能在商店买到的是地图。くに 是国家，かた、ひと 都指人。'],
+ ['甲：小野さん、これ、どうぞ\n乙：＿＿＿＿、なんですか。','あっ おっ えっ わあ','C','えっ','按第 2 课对话，刚收到礼物时先问“咦，是什么呀？”用 えっ。看到礼物后发出赞叹才用 わあ。']
+];
+const classFill=[
+ ['请用片假名写出以下单词。\n41　笔记本＿＿＿＿\n42　电视机＿＿＿＿。',['ノート','テレビ'],'笔记本中间写一条长音线。电视机的最后一个字是 ビ，记得加两点。',10],
+ ['日语发音除 50 音图的清音外，还有 4 行浊音，（其中＿＿、＿＿、＿＿、＿＿、＿＿这 5 个假名放在词头时发浊音，放在词中和词尾时发鼻浊音）和 1 行半浊音，半浊音分别是＿＿、＿＿、＿＿、＿＿、＿＿。',['が　ぎ　ぐ　げ　ご','ぱ　ぴ　ぷ　ぺ　ぽ'],'按课堂的鼻浊音规则填 が 行。第一行给 か 行加两点，第二行给 は 行加小圆圈。实际说话时鼻浊音的使用因人而异。',10],
+ ['在学习过程中，我们学习了很多表示场所的日语单词，如邮便局、花屋、教室。请再列出三个表示场所的日语单词，并在汉字上用平假名标上读音。\n＿＿＿＿、＿＿＿＿、＿＿＿＿。',X.place.slice(0,3).map(r=>r[1]),'题目说“再列出”，换三个地点。可以想象从银行走到书店，再到车站。其他学过的场所词也可以。',10],
+ ['在日本，和别人搭话时，一般不直接称呼对方“叔叔”或“阿姨”等，而是会说＿＿＿＿。',[X.extra[7][1]],'先用 あのう 引起注意，再用 すみません 表示打扰了。接上 トイレはどこですか，就是翻译里的问路题。',10],
+ ['日语的星期天是「日曜日」，星期一到星期六依次是「月曜日」、……（读音：＿＿＿＿）',X.week.slice(0,7).map(r=>r[1]),'先背月、火、水、木、金、土、日，再接 ようび。月曜日写 げつようび。老师在 Word 里另外示范了火曜日，读 かようび。',20],
+ ['日语中家人的称谓，分为尊敬语和自谦语两种。尊敬语用于称呼和提及别人家人时，自谦语用于向别人提及自己家人时。如妈妈一词，尊敬语是「おかあさん」，自谦语是「はは」，“爸爸”的尊敬语读音是＿＿＿＿，自谦语读音是＿＿＿＿。',X.kin[0].slice(1,3),'敬称写 おとうさん，とう 里的 う 要写出来。向别人提起自己的爸爸写 ちち。两个 ち 连在一起。',10]
+];
+const classTr=['早上好。（郑重的说法）','森先生不是学生。','请问厕所在哪里？','今天是星期一还是星期二啊？'].map((t,i)=>[t,[X.tr[i][1]],X.tr[i][2],Math.ceil(raw(X.tr[i][1]).length/5)*5]);
+const classSets=[classFill,classMC,classTr];
+const classKey=(section,i)=>'L'+section+i;
+classSets.forEach((data,k)=>data.forEach((r,i)=>{
+ const mc=k===1,id=classKey(k,i);
+ add(id,r[0]+(mc?'　'+r[1].split(' ').join(' ／ '):''),mc?r[3]:r[1].join('、'),mc?r[2]+'　'+r[4]:r[2],'课堂例题 · '+classTabs[k]);
+ bank[id].long=k===2||(!mc&&r[1].length>1)
+}));
+function classAnswer(k,i,r){
+ const mc=k===1;
+ const lines=mc?[r[3]]:r[1];
+ const captions=mc?[r[2]]:k===0?[['41','42'],['鼻浊音','半浊音'],['银行','书店','车站'],[],X.week.slice(0,7).map(a=>a[0]),['尊敬语','自谦语']][i]:[];
+ const label=k===2?'老师示范答案':k===0&&i===4?'复习补充 · 星期读音':k===0&&i===2?'参考答案 · 举例':'参考答案';
+ let extra='';
+ if(k===0&&i===2)extra='<p>老师的 Word 示范里，'+speak('ホテル')+' 直接写片假名，'+speak(X.place[0][1])+' 在汉字正上方写平假名。</p>';
+ if(k===0&&i===5)extra='<a href="#ref">复习第 36 页家人称呼 →</a>';
+ return '<div class="clAnswer" hidden><small>'+label+'</small><div class="clLines">'+lines.map((a,j)=>'<div>'+(captions[j]?'<em>'+captions[j]+'</em>':'')+speak(a)+'</div>').join('')+'</div><p>'+(mc?r[4]:r[2])+'</p>'+extra+'</div>'
+}
+function classCard(k,i,r){
+ const id=classKey(k,i),mc=k===1;
+ let options=mc?'<div class="clChoices">'+r[1].split(' ').map((v,j)=>btn('cls-pick-'+i+'-'+j,'<b>'+letters[j]+'</b><span lang="ja">'+v+'</span>')).join('')+'</div><div class="clVerdict" role="status"></div>':'';
+ let hint=k===0&&i===4?'<p class="clGap">截图到「月曜日」后就中断了，读音空对应的词看不清。</p>':'';
+ return '<article class="clCard" data-cl="'+id+'"><div class="clQ"><small>0'+(i+1)+'</small><div'+(mc?' lang="ja"':'')+'>'+r[0].replace(/＿+/g,t=>'<span class="clBlank" style="width:'+t.length*.92+'em">'+t+'</span>')+'</div></div>'+hint+options+
+ '<div class="clPad" hidden></div><div class="clActions">'+btn('cls-see-'+id,'看答案','clSee')+(!mc?btn('cls-write-'+id,'动笔写','clWrite'):'')+btn('cls-flag-'+id,db.bad.includes(id)?'已加入错题':'加入错题','clFlag')+'</div>'+classAnswer(k,i,r)+'</article>'
+}
+function classKana(){
+ let chart=X.grid.map(([row,roman])=>[...row].map((h,j)=>h==='-'?'<div class="clSkip"></div>':'<div><strong lang="ja">'+h+' '+String.fromCharCode(h.charCodeAt(0)+96)+'</strong><small>'+roman[j]+'</small></div>').join('')).join('');
+ return '<article class="clCard"><b>一、请把假名表补充完整。（0.5 × 40 = 20）</b><p>老师展示了题型和分值，截图中没有具体空位。下表供复习，练习中的 40 个空由程序选取。</p><a class="clNext" href="#table">自编练习 · 默写 40 空 →</a></article><h2>五十音对照表</h2><p>先顺着读 あ・い・う・え・お，再逐行换开头的音。每格左边是平假名，右边是片假名。</p><div class="clKana">'+chart+'</div><a class="clNext" href="kana.html">去看笔顺、跟读和描红 →</a>'
+}
+function classSheet(){
+ return '<div class="clSheetTitle">随堂练习答题表 · 点选项自动填入'+btn('cls-restart','重做')+'</div><div class="clSheet">'+classMC.map((_,i)=>btn('cls-jump-'+i,'<small>0'+(i+1)+'</small><b>·</b>')).join('')+'</div>'
+}
+function classPage(k){
+ let intro=['二、请在横线上填上合适的内容。（1 × 25 = 25）','三、请在四个选项中选择一个正确的答案。（1 × 25 = 25 分）','四、请把以下句子翻译成日语。（2 × 15 = 30 分）'];
+ let reminder=['下方是截图里的 6 组题。先试写，再对照参考答案。','请把答案填到下表中，否则不得分。','请在日语汉字上标注读音。下面 4 句附老师示范答案。'];
+ let link=['接着练单选','接着练翻译','看假名补表题型'];
+ let body=k===3?classKana():'<div class="clIntro">'+intro[k].replace(/（[^（）]+）/,'<span>$&</span>')+'<p>'+reminder[k]+'</p></div>'+(k===1?classSheet():'')+classSets[k].map((r,i)=>classCard(k,i,r)).join('')+
+ '<a class="clNext" href="#'+classRoutes[k+1]+'">'+link[k]+' →</a>';
+ render('<section class="classroom"><div class="clHeading"><h2>老师课堂例题</h2>'+(k===3?'':btn('cls-all','展开全部答案'))+'</div><div class="clNav">'+classTabs.map((tab,i)=>'<a href="#'+classRoutes[i]+'"'+(k===i?' aria-current="page"':'')+'>'+tab+'<small>'+['6 组','6 题','4 句','题型'][i]+'</small></a>').join('')+'</div>'+body+'</section>','class');
+ if(k===1)for(const i of Object.keys(classPicked))classGrade(+i,classPicked[i],false)
+}
+function classShow(a,yes){
+ q('.clAnswer',a).hidden=!yes;
+ const b=q('.clSee',a);b.textContent=yes?'收起答案':'看答案';b.setAttribute('aria-expanded',String(yes));
+ const all=!q('.clAnswer[hidden]',pane),toggle=q('[data-act="cls-all"]',pane);
+ toggle.textContent=all?'收起全部答案':'展开全部答案';toggle.setAttribute('aria-expanded',String(all))
+}
+function classGrade(i,j,expand){
+ const id=classKey(1,i),a=q('[data-cl="'+id+'"]',pane);
+ classPicked[i]=j;
+ q('.clSheet [data-act="cls-jump-'+i+'"] b',pane).textContent=letters[j];
+ const correct=letters[j]===classMC[i][2];
+ many('.clChoices button',a).forEach((b,n)=>{
+  b.classList.toggle('clGood',n===j&&correct);b.classList.toggle('clMiss',n===j&&!correct);
+  b.setAttribute('aria-pressed',String(n===j))
+ });
+ q('.clVerdict',a).textContent=correct?'选对了':'已加入错题，可以再选一次。';
+ if(expand){
+  wrong(id,!correct);
+  q('.clFlag',a).textContent=correct?'加入错题':'已加入错题';
+  classShow(a,true)
+ }
+}
+function classWrite(a,id){
+ const pad=q('.clPad',a),k=+id[1],i=+id[2],n=classSets[k][i][3];
+ pad.hidden=!pad.hidden;
+ q('.clWrite',a).textContent=pad.hidden?'动笔写':'收起手写';
+ if(pad.hidden||pad.firstChild)return;
+ const two=k===2||i===2||i===4;
+ pad.innerHTML='<p>'+(two?'上格写读音，下格写正文。':'每格写一个假名，长音线也占一格。')+' 可点「放大写」。</p><div class="'+(two?'xlines':'xword')+'">'+Array.from({length:n},()=>two?'<div>'+box('注音','xtop')+box('正文')+'</div>':box()).join('')+'</div><div class="ink-actions">'+Ink.bar+'</div>';
+ classPad[id]=Ink.attach(pad,classPad[id])
+}
+function classAction(cmd){
+ const [,action,id,n]=cmd.split('-');
+ if(action==='close')return root.close();
+ if(action==='pick')return classGrade(+id,+n,true);
+ if(action==='all'){
+  const open=!!q('.clAnswer[hidden]',pane);
+  return many('.clCard',pane).forEach(a=>classShow(a,open))
+ }
+ if(action==='jump')return q('[data-cl="L1'+id+'"]',pane).scrollIntoView({block:'start'});
+ if(action==='restart'){for(const n of Object.keys(classPicked))delete classPicked[n];return classPage(1)}
+ const a=q('[data-cl="'+id+'"]',pane);
+ if(action==='write')return classWrite(a,id);
+ if(action==='see')return classShow(a,q('.clAnswer',a).hidden);
+ if(action==='flag'){
+  wrong(id,!db.bad.includes(id));
+  q('.clFlag',a).textContent=db.bad.includes(id)?'已加入错题':'加入错题'
+ }
+}
+
 const kinds={fill:'f',tr:'t',kin:'ab',dates:'w',loc:'p',voc:'l'};
 function start(k){
  head=k;cache={};idx=0;items=k==='retry'?db.bad.filter(x=>bank[x]):Object.keys(bank).filter(id=>kinds[k].includes(id[0]));
  if(!['fill','tr'].includes(k))items=shuf(items);
- if(!items.length){render(title('还没有手写错题','在核对时选择「再练」，这道题就会出现在这里。')+btn('home',inWork?'回作业专项':'回模拟卷'),'done');return}
+ if(!items.length){render(title('错题本还是空的','课堂题点「加入错题」，作业核对时点「再练」，都能在这里找回。')+(location.hash==='#repeat'?btn('cls-close','回首页'):btn('home',inWork?'回作业专项':'回模拟卷')),'done');return}
  task()
 }
 function next(d){idx+=d;if(idx>=items.length){
- let remain=items.filter(i=>db.bad.includes(i));render(title('这一组练完了','本组还有 '+remain.length+' 项需要再练。')+(remain.length?btn('redoX','只重练这几项','xgo'):'')+btn('home',inWork?'回作业专项':'回模拟卷'),'done');items=remain;return
+ let remain=items.filter(i=>db.bad.includes(i));render(title('这一组练完了','本组还有 '+remain.length+' 项需要再练。')+(remain.length?btn('redoX','只重练这几项','xgo'):'')+(location.hash==='#repeat'?btn('cls-close','回首页'):btn('home',inWork?'回作业专项':'回模拟卷')),'done');items=remain;return
  }task()
 }
 function task(){
@@ -925,7 +1101,7 @@ function openSprint(){
  if(root.open)return;
  many('audio').forEach(x=>x.pause());root.showModal();if(!mode||!pane.children.length)home();
 }
-q('#xsprint').onclick=()=>launchHub('sprint');
+q('#xsprint').onclick=()=>launchHub('mock');
 q('#shome').onclick=()=>inWork?work():home();
 q('#sclose').onclick=()=>root.close();
 root.onclose=()=>{stopX();window.dispatchEvent(new Event('panelclosed'))};
@@ -970,12 +1146,10 @@ const home=document.getElementById('hq'),modal=document.getElementById('sprint')
 if(!home)return;
 const one=s=>document.getElementById(s);
 function refresh(){
- const [done,errors,next]=window.workProgress();
- one('hqMark').textContent='作业已练 '+done+' / 62';one('hqLine').value=done;
- one('hqBegin').textContent=next?'接着上次的作业　→':'先练 12 道重点题　→';
- one('hqBegin').dataset.hub=next?'resume':'key';
- one('hqErrors').textContent='回看错题 · '+errors;
- one('hqPage').textContent=current>1?'继续第 '+current+' 页 · 共 75 页':'75 页讲义 · 分章听讲'
+ const [done,errors]=window.workProgress();
+ one('hqMark').textContent='已练 '+done+' / 62';
+ one('hqErrors').textContent=errors?errors+' 题待复习':'暂无错题';
+ one('hqPage').textContent=current>1?'继续第 '+current+' 页':'共 75 页'
 }
 function show(place){
  if(typeof stop==='function')stop();
@@ -987,9 +1161,10 @@ function show(place){
  if(book&&place!=='book')go(+place.slice(1));
  if(!book)refresh();
  window.scrollTo(0,0);
- if(['work','sprint','sprintB','repeat','ref','key','resume','table'].includes(place))window.openPanel(place);
+ if(['class','choice','translate','kanaInfo','mock','work','sprint','sprintB','repeat','ref','key','resume','table'].includes(place))window.openPanel(place);
  else if(modal.open)modal.close()
 }
+home.querySelector('.hqCover').onclick=e=>{if(!e.target.closest('button'))location.hash='class'};
 one('hqSettings').onclick=()=>one('openSettings').click();
 home.querySelectorAll('[data-hub]').forEach(b=>b.onclick=()=>{location.hash=b.dataset.hub});
 window.addEventListener('hashchange',()=>show(location.hash.slice(1)));
