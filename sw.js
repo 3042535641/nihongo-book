@@ -1,5 +1,5 @@
 const BASE=self.registration.scope;
-const CACHE='nihongo-book-f3dbe7297a', CORE=["index.html","kana.html","icon-180.png","icon-192.png","icon-512.png","manifest.webmanifest","scenes.webp"];
+const CACHE='nihongo-book-fb2b61a563', CORE=["index.html","kana.html","icon-180.png","icon-192.png","icon-512.png","manifest.webmanifest","scenes.webp"];
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const bin=await caches.open(CACHE);await bin.addAll(CORE.map(p=>new Request(new URL(p,BASE),{cache:'reload'})));await self.skipWaiting()
 })()));
